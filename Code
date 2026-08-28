@@ -1,0 +1,58 @@
+<div class="details">
+
+    <p>📅 Friday 23 October 2026</p>
+
+    <p>📍 Wonderland Gardens, Tauranga</p>
+
+    <p>🍸 Drinks & Canapés</p>
+
+    <p>🎩 Alice in Wonderland Inspired Dress Code</p>
+
+    <p>⏰ 6:00 pm until late</p>
+
+</div>
+
+<!-- Countdown -->
+
+<div class="countdown-section">
+
+    <h3>⏰ The White Rabbit's Clock ⏰</h3>
+
+    <p class="countdown-text">
+        How long until the tea party begins?
+    </p>
+
+    <div id="countdown">
+
+        <div class="time-box">
+            <span id="days">00</span>
+            <label>☕ Teacups</label>
+        </div>
+
+        <div class="time-box">
+            <span id="hours">00</span>
+            <label>🐇 Rabbits</label>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">00</span>
+            <label>♠ Cards</label>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">00</span>
+            <label>⏱ Ticks</label>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="rsvp">
+
+    <a href="https://forms.microsoft.com"
+       target Queen Loses Her Head
+
+    </a>
+
+</div>
